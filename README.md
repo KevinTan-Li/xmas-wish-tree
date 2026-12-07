@@ -3,6 +3,8 @@
 一棵可以直接双击打开的互动圣诞树：点亮 24 盏彩灯、写下心愿、生成祝福贺卡。
 页面不依赖 CDN、在线字体或外部图片，所有素材都在本地，断网也能完整运行。
 
+**在线版**：<https://kevintan-li.github.io/xmas-wish-tree/>（GitHub Pages，HTTPS）
+
 ## 运行
 
 - **直接打开**：双击 `index.html`（Chrome / Edge / Firefox / Safari 均可）。
